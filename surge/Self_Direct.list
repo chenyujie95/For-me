@@ -16,7 +16,7 @@ DOMAIN-KEYWORD,wise.com
 DOMAIN-KEYWORD,announce
 DOMAIN-KEYWORD,torrent
 DOMAIN,appsec-mobile.meituan.com
-DOMAIN,httpdns.bilivideo.com
+DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-KEYWORD,xmancdn
 DOMAIN-KEYWORD,api-huacloud
