@@ -30,6 +30,9 @@ payload:
   - DOMAIN-KEYWORD,bochk
   - DOMAIN-KEYWORD,announce
   - DOMAIN-KEYWORD,torrent
+  - DOMAIN-SUFFIX,bilivideo.com
+  - DOMAIN-SUFFIX,bilivideo.cn
+  - DOMAIN-SUFFIX,bilibili.com
 # 群晖官方 DDNS 及相关服务
   - DOMAIN-SUFFIX,synology.com,DIRECT
   - DOMAIN-SUFFIX,synology.cn,DIRECT
