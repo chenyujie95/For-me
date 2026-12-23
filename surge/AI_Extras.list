@@ -31,3 +31,8 @@ DOMAIN-SUFFIX,devinapps.com
 
 # Cursor 官方服务
 DOMAIN-SUFFIX,cursor.com
+
+# Kiro core
+DOMAIN-SUFFIX,kiro.dev
+DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
