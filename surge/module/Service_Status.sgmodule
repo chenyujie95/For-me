@@ -1,8 +1,8 @@
 #!name=服务状态
 #!desc=在 Surge 首页显示 VPS.Taxi-LA 和 Cloudnium-DAL 的实时状态，数据来自自建探针
 #!category=Monitor
-#!arguments=base:
-#!arguments-desc=base：状态接口目录，格式 https://域名:端口/surge/密钥（末尾不带斜杠）
+#!arguments=base:none
+#!arguments-desc=base 填状态接口目录，即以 https 开头、到密钥为止的地址，末尾不带斜杠
 
 [Panel]
 node-la = script-name=node-panel-la, update-interval=60
