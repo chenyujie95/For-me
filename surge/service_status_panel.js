@@ -14,8 +14,10 @@ function clock(seconds) {
   return `${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
 
-if (!args.url || !args.id || args.url.startsWith("/")) {
+if (!args.url || !args.id) {
   fail("模块参数缺少 url 或 id");
+} else if (!/^https?:\/\//.test(args.url)) {
+  fail("请在模块参数 base 里填写状态地址");
 } else {
   $httpClient.get({ url: args.url, timeout: 8 }, (error, response, data) => {
     if (error) return fail(`获取失败：${error}`);
