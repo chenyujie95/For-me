@@ -32,8 +32,8 @@ if (!args.url || !args.id) {
     const node = (payload.nodes || []).find((item) => String(item.id) === String(args.id));
     if (!node) return fail(`找不到节点 ${args.id}`);
     $done({
-      title: node.title,
-      content: `${node.content}\n更新于 ${clock(payload.generated_at)}`,
+      title: `${node.title}\u3000\u3000${clock(payload.generated_at)}`,
+      content: node.content,
       icon: node.icon,
       "icon-color": node["icon-color"],
     });
