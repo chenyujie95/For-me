@@ -1,0 +1,13 @@
+#!name=服务状态
+#!desc=在 Surge 首页显示 VPS.Taxi-LA 和 Cloudnium-DAL 的实时状态，数据来自自建探针
+#!category=Monitor
+#!arguments=base:
+#!arguments-desc=base：状态接口目录，格式 https://域名:端口/surge/密钥（末尾不带斜杠）
+
+[Panel]
+node-la = script-name=node-panel-la, update-interval=60
+node-dal = script-name=node-panel-dal, update-interval=60
+
+[Script]
+node-panel-la = type=generic, timeout=15, script-path=https://raw.githubusercontent.com/chenyujie95/For-me/master/surge/service_status_panel.js, argument=url={{{base}}}/status.json&id=1
+node-panel-dal = type=generic, timeout=15, script-path=https://raw.githubusercontent.com/chenyujie95/For-me/master/surge/service_status_panel.js, argument=url={{{base}}}/status.json&id=2
